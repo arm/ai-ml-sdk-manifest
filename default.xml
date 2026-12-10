@@ -11,7 +11,6 @@ SPDX-License-Identifier: Apache-2.0
 
   <!-- dependencies start -->
   <project path="dependencies/glslang" remote="github" name="KhronosGroup/glslang" revision="refs/tags/vulkan-sdk-1.4.357.0" groups="all scenario-runner emulation-layer workload-lib"/>
-  <project path="dependencies/SPIRV-Cross" remote="github" name="KhronosGroup/SPIRV-Cross" revision="refs/tags/vulkan-sdk-1.4.357.0" groups="all emulation-layer"/>
   <project path="dependencies/SPIRV-Headers" remote="github" name="KhronosGroup/SPIRV-Headers" revision="refs/tags/vulkan-sdk-1.4.357.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
   <project path="dependencies/SPIRV-Tools" remote="github" name="KhronosGroup/SPIRV-Tools" revision="refs/tags/vulkan-sdk-1.4.357.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
   <project path="dependencies/Vulkan-Headers" remote="github" name="KhronosGroup/Vulkan-Headers" revision="refs/tags/vulkan-sdk-1.4.357.0" groups="all scenario-runner emulation-layer workload-lib"/>
