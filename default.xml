@@ -10,12 +10,12 @@ SPDX-License-Identifier: Apache-2.0
   <default sync-c="true" sync-tags="false"/>
 
   <!-- dependencies start -->
-  <project path="dependencies/glslang" remote="github" name="KhronosGroup/glslang" revision="refs/tags/vulkan-sdk-1.4.357.0" groups="all scenario-runner emulation-layer workload-lib"/>
-  <project path="dependencies/SPIRV-Headers" remote="github" name="KhronosGroup/SPIRV-Headers" revision="refs/tags/vulkan-sdk-1.4.357.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
-  <project path="dependencies/SPIRV-Tools" remote="github" name="KhronosGroup/SPIRV-Tools" revision="refs/tags/vulkan-sdk-1.4.357.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
-  <project path="dependencies/Vulkan-Headers" remote="github" name="KhronosGroup/Vulkan-Headers" revision="refs/tags/vulkan-sdk-1.4.357.0" groups="all scenario-runner emulation-layer workload-lib"/>
+  <project path="dependencies/glslang" remote="github" name="KhronosGroup/glslang" revision="refs/tags/vulkan-sdk-1.4.363.0" groups="all scenario-runner emulation-layer workload-lib"/>
+  <project path="dependencies/SPIRV-Headers" remote="github" name="KhronosGroup/SPIRV-Headers" revision="refs/tags/vulkan-sdk-1.4.363.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
+  <project path="dependencies/SPIRV-Tools" remote="github" name="KhronosGroup/SPIRV-Tools" revision="refs/tags/vulkan-sdk-1.4.363.0" upstream="main" groups="all scenario-runner emulation-layer workload-lib"/>
+  <project path="dependencies/Vulkan-Headers" remote="github" name="KhronosGroup/Vulkan-Headers" revision="refs/tags/vulkan-sdk-1.4.363.0" groups="all scenario-runner emulation-layer workload-lib"/>
 
-  <project path="dependencies/DirectXShaderCompiler" remote="github" name="microsoft/DirectXShaderCompiler" revision="refs/tags/v1.9.2607" groups="all scenario-runner workload-lib" sync-s="true"/>
+  <project path="dependencies/DirectXShaderCompiler" remote="github" name="microsoft/DirectXShaderCompiler" revision="refs/tags/v1.10.2611" groups="all scenario-runner workload-lib" sync-s="true"/>
 
   <project path="dependencies/llvm-project" remote="github" name="llvm/llvm-project" revision="e57b509491748462083cd9069c216e8d09bc846c" upstream="main" groups="all model-converter"/>
   <project path="dependencies/tosa-tools" remote="gitlab-arm" name="tosa/tosa-tools" revision="refs/tags/v2026.11.0" groups="all model-converter"/>
@@ -25,7 +25,7 @@ SPDX-License-Identifier: Apache-2.0
   <project path="dependencies/json" remote="github" name="nlohmann/json" revision="refs/tags/v3.12.0" groups="all scenario-runner vgf-lib model-converter emulation-layer"/>
   <project path="dependencies/pybind11" remote="github" name="pybind/pybind11" revision="refs/tags/v3.1.0" groups="all scenario-runner model-converter vgf-lib"/>
 
-  <project path="dependencies/googletest" remote="github" name="google/googletest" revision="refs/tags/v1.17.0" groups="all scenario-runner emulation-layer model-converter vgf-lib workload-lib"/>
+  <project path="dependencies/googletest" remote="github" name="google/googletest" revision="refs/tags/v1.18.0" groups="all scenario-runner emulation-layer model-converter vgf-lib workload-lib"/>
   <!-- dependencies end -->
 
   <!-- sw start -->
